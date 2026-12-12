@@ -1,0 +1,7 @@
+{
+  "clone": {
+    "depth": 1,
+    "singleBranch": true,
+    "tags": false
+  }
+}
