@@ -256,6 +256,7 @@ export function usePreviewTrigger(
     },
     popoverProps: {
       id: popoverId,
+      'aria-labelledby': 'preview-trigger-label',
       onFocusWithin: keepOpen,
       onBlurWithin: checkClose
     }
